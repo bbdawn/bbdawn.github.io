@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-03T02:48:19Z",
-  "score": 32.4285714285714,
-  "rating": "fear",
-  "previousClose": 34.9714285714286,
-  "previousWeek": 20.9142857142857,
-  "previousMonth": 19.391718426501,
-  "previousYear": 23.257142857142856,
+  "updatedAt": "2026-12-04T03:44:24Z",
+  "score": 47.1714285714286,
+  "rating": "neutral",
+  "previousClose": 32.4285714285714,
+  "previousWeek": 21.3428571428571,
+  "previousMonth": 23.5428571428571,
+  "previousYear": 24.771428571428572,
   "components": {
     "market_momentum_sp500": {
-      "score": 12.2,
+      "score": 13,
       "rating": "extreme fear"
     },
     "stock_price_strength": {
-      "score": 30.2,
+      "score": 31.4,
       "rating": "fear"
     },
     "stock_price_breadth": {
-      "score": 49,
+      "score": 52.6,
       "rating": "neutral"
     },
     "put_call_options": {
-      "score": 55.2,
+      "score": 68,
       "rating": "greed"
     },
     "market_volatility_vix": {
@@ -28,19 +28,15 @@
       "rating": "neutral"
     },
     "junk_bond_demand": {
-      "score": 3.6,
-      "rating": "extreme fear"
+      "score": 31.2,
+      "rating": "fear"
     },
     "safe_haven_demand": {
-      "score": 26.8,
-      "rating": "fear"
+      "score": 84,
+      "rating": "extreme greed"
     }
   },
   "historical": [
-    {
-      "x": 1781568000000,
-      "y": 39.51
-    },
     {
       "x": 1781654400000,
       "y": 32.94
@@ -511,11 +507,15 @@
     },
     {
       "x": 1796169600000,
-      "y": 32.43
+      "y": 43.2
     },
     {
-      "x": 1796255993000,
-      "y": 32.43
+      "x": 1796256000000,
+      "y": 47.17
+    },
+    {
+      "x": 1796342387000,
+      "y": 47.17
     }
   ]
 }
