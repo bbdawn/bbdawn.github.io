@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:13:28Z",
+  "updatedAt": "2026-12-05T12:21:04Z",
   "quotes": {
     "005930.KS": {
       "price": 188800.0,
@@ -1038,7 +1038,7 @@
       ]
     },
     "GC=F": {
-      "price": 3820.1,
+      "price": 3783.3,
       "previousClose": 3770.9,
       "currency": "USD",
       "name": "Gold Feb 27",
@@ -1046,10 +1046,6 @@
       "fiftyTwoWeekHigh": 5586.2,
       "fiftyTwoWeekLow": 3425.2,
       "history": [
-        {
-          "x": 1788494400000,
-          "y": 4476.6
-        },
         {
           "x": 1788840000000,
           "y": 4439
@@ -1300,18 +1296,18 @@
         },
         {
           "x": 1796360400000,
-          "y": 3820.1
+          "y": 3783.3
         }
       ]
     },
     "BTC-USD": {
-      "price": 44090.73,
+      "price": 42688.64,
       "previousClose": 45419.41,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1796440405,
+      "time": 1796473260,
       "fiftyTwoWeekHigh": 97860.6,
-      "fiftyTwoWeekLow": 43277.99,
+      "fiftyTwoWeekLow": 41949.035,
       "history": [
         {
           "x": 1788566400000,
@@ -1674,8 +1670,12 @@
           "y": 52760.89
         },
         {
+          "x": 1796342400000,
+          "y": 45358.29
+        },
+        {
           "x": 1796428800000,
-          "y": 44090.73
+          "y": 42688.64
         }
       ]
     },
@@ -3270,11 +3270,11 @@
       ]
     },
     "KRW=X": {
-      "price": 1318.08,
+      "price": 1322.7,
       "previousClose": 1317.52,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1796423369,
+      "time": 1796441437,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1313.04,
       "history": [
@@ -3537,11 +3537,15 @@
         {
           "x": 1796342400000,
           "y": 1316.39
+        },
+        {
+          "x": 1796441437000,
+          "y": 1322.7
         }
       ]
     },
     "CL=F": {
-      "price": 83.07,
+      "price": 83.15,
       "previousClose": 84.36,
       "currency": "USD",
       "name": "Crude Oil Jan 27",
@@ -3549,10 +3553,6 @@
       "fiftyTwoWeekHigh": 119.48,
       "fiftyTwoWeekLow": 54.98,
       "history": [
-        {
-          "x": 1788494400000,
-          "y": 91.48
-        },
         {
           "x": 1788840000000,
           "y": 93.03
@@ -3803,7 +3803,7 @@
         },
         {
           "x": 1796360400000,
-          "y": 83.07
+          "y": 83.15
         }
       ]
     }
