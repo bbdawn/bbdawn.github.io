@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:21:04Z",
+  "updatedAt": "2026-12-05T20:44:58Z",
   "quotes": {
     "005930.KS": {
       "price": 188800.0,
@@ -1301,13 +1301,13 @@
       ]
     },
     "BTC-USD": {
-      "price": 42688.64,
+      "price": 43154.42,
       "previousClose": 45419.41,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1796473260,
+      "time": 1796503496,
       "fiftyTwoWeekHigh": 97860.6,
-      "fiftyTwoWeekLow": 41949.035,
+      "fiftyTwoWeekLow": 41185.41,
       "history": [
         {
           "x": 1788566400000,
@@ -1675,7 +1675,7 @@
         },
         {
           "x": 1796428800000,
-          "y": 42688.64
+          "y": 43154.42
         }
       ]
     },
@@ -1684,7 +1684,7 @@
       "previousClose": 672.16,
       "currency": "USD",
       "name": "Invesco QQQ Trust",
-      "time": 1796418000,
+      "time": 1796418001,
       "fiftyTwoWeekHigh": 762.86,
       "fiftyTwoWeekLow": 555.6,
       "history": [
@@ -3274,7 +3274,7 @@
       "previousClose": 1317.52,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1796441437,
+      "time": 1796441430,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1313.04,
       "history": [
@@ -3539,7 +3539,7 @@
           "y": 1316.39
         },
         {
-          "x": 1796441437000,
+          "x": 1796441430000,
           "y": 1322.7
         }
       ]
