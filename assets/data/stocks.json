@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:56:11Z",
+  "updatedAt": "2026-12-06T18:26:43Z",
   "quotes": {
     "005930.KS": {
       "price": 188800.0,
@@ -8,7 +8,7 @@
       "name": "Samsung Electronics Co., Ltd.",
       "time": 1796365803,
       "fiftyTwoWeekHigh": 374500.0,
-      "fiftyTwoWeekLow": 102700.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1788480000000,
@@ -267,7 +267,7 @@
       "name": "SK hynix Inc.",
       "time": 1796365810,
       "fiftyTwoWeekHigh": 2987000.0,
-      "fiftyTwoWeekLow": 525000.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1788480000000,
@@ -526,7 +526,7 @@
       "name": "Hyundai Motor Company",
       "time": 1796365810,
       "fiftyTwoWeekHigh": 783000.0,
-      "fiftyTwoWeekLow": 240500.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1788480000000,
@@ -785,7 +785,7 @@
       "name": "KOSPI Composite Index",
       "time": 1796382340,
       "fiftyTwoWeekHigh": 9385.59,
-      "fiftyTwoWeekLow": 3975.5,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1788480000000,
@@ -1301,13 +1301,13 @@
       ]
     },
     "BTC-USD": {
-      "price": 44546.92,
+      "price": 46010.84,
       "previousClose": 43019.67,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1796550970,
+      "time": 1796581602,
       "fiftyTwoWeekHigh": 97860.6,
-      "fiftyTwoWeekLow": 41949.035,
+      "fiftyTwoWeekLow": 40863.93,
       "history": [
         {
           "x": 1788652800000,
@@ -1675,7 +1675,7 @@
         },
         {
           "x": 1796515200000,
-          "y": 44546.92
+          "y": 46010.84
         }
       ]
     },
@@ -3270,11 +3270,11 @@
       ]
     },
     "KRW=X": {
-      "price": 1322.7,
+      "price": 1318.08,
       "previousClose": 1317.52,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1796527838,
+      "time": 1796579232,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1313.04,
       "history": [
@@ -3539,8 +3539,8 @@
           "y": 1316.39
         },
         {
-          "x": 1796527838000,
-          "y": 1322.7
+          "x": 1796579232000,
+          "y": 1318.08
         }
       ]
     },
