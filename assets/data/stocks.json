@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:20:32Z",
+  "updatedAt": "2026-12-13T13:41:00Z",
   "quotes": {
     "005930.KS": {
       "price": 175900.0,
@@ -1305,11 +1305,11 @@
       ]
     },
     "BTC-USD": {
-      "price": 47768.06,
+      "price": 47876.24,
       "previousClose": 47601.47,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1797121230,
+      "time": 1797169259,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1674,8 +1674,12 @@
           "y": 46930.45
         },
         {
+          "x": 1797033600000,
+          "y": 47602.06
+        },
+        {
           "x": 1797120000000,
-          "y": 47768.06
+          "y": 47876.24
         }
       ]
     },
@@ -3294,7 +3298,7 @@
       "previousClose": 1330.24,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1797046250,
+      "time": 1797132635,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1308.56,
       "history": [
@@ -3559,7 +3563,7 @@
           "y": 1325.91
         },
         {
-          "x": 1797046250000,
+          "x": 1797132635000,
           "y": 1323.7
         }
       ]
