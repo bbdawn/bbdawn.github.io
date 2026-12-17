@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T06:46:55Z",
+  "updatedAt": "2026-12-17T13:53:57Z",
   "quotes": {
     "005930.KS": {
-      "price": 179100.0,
+      "price": 179000.0,
       "previousClose": 174000.0,
       "currency": "KRW",
       "name": "Samsung Electronics Co., Ltd.",
-      "time": 1797488399,
+      "time": 1797489022,
       "fiftyTwoWeekHigh": 374500.0,
-      "fiftyTwoWeekLow": 103400.0,
+      "fiftyTwoWeekLow": 105700.0,
       "history": [
         {
           "x": 1789603200000,
@@ -256,18 +256,18 @@
         },
         {
           "x": 1797465600000,
-          "y": 179100
+          "y": 179000
         }
       ]
     },
     "000660.KS": {
-      "price": 1223000.0,
+      "price": 1224000.0,
       "previousClose": 1176000.0,
       "currency": "KRW",
       "name": "SK hynix Inc.",
-      "time": 1797488399,
+      "time": 1797489016,
       "fiftyTwoWeekHigh": 2987000.0,
-      "fiftyTwoWeekLow": 525000.0,
+      "fiftyTwoWeekLow": 537000.0,
       "history": [
         {
           "x": 1789603200000,
@@ -515,16 +515,16 @@
         },
         {
           "x": 1797465600000,
-          "y": 1223000
+          "y": 1224000
         }
       ]
     },
     "005380.KS": {
-      "price": 264500.0,
+      "price": 265000.0,
       "previousClose": 266000.0,
       "currency": "KRW",
       "name": "Hyundai Motor Company",
-      "time": 1797488396,
+      "time": 1797489022,
       "fiftyTwoWeekHigh": 783000.0,
       "fiftyTwoWeekLow": 240500.0,
       "history": [
@@ -774,16 +774,16 @@
         },
         {
           "x": 1797465600000,
-          "y": 264500
+          "y": 265000
         }
       ]
     },
     "^KS11": {
-      "price": 5150.17,
+      "price": 5153.66,
       "previousClose": 5039.69,
       "currency": "KRW",
       "name": "KOSPI Composite Index",
-      "time": 1797488810,
+      "time": 1797505540,
       "fiftyTwoWeekHigh": 9385.59,
       "fiftyTwoWeekLow": 3975.5,
       "history": [
@@ -1033,16 +1033,16 @@
         },
         {
           "x": 1797465600000,
-          "y": 5150.17
+          "y": 5153.66
         }
       ]
     },
     "GC=F": {
-      "price": 3703.6,
+      "price": 3698.2,
       "previousClose": 3638.8,
       "currency": "USD",
       "name": "Gold Feb 27",
-      "time": 1797489411,
+      "time": 1797515034,
       "fiftyTwoWeekHigh": 5586.2,
       "fiftyTwoWeekLow": 3425.2,
       "history": [
@@ -1304,16 +1304,16 @@
         },
         {
           "x": 1797483600000,
-          "y": 3703.6
+          "y": 3698.2
         }
       ]
     },
     "BTC-USD": {
-      "price": 45127.46,
+      "price": 45512.7,
       "previousClose": 43981.74,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1797490011,
+      "time": 1797515634,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1678,8 +1678,12 @@
           "y": 44234.39
         },
         {
+          "x": 1797379200000,
+          "y": 43988.54
+        },
+        {
           "x": 1797465600000,
-          "y": 45127.46
+          "y": 45512.7
         }
       ]
     },
@@ -3019,18 +3023,14 @@
       ]
     },
     "^VIX": {
-      "price": 23.77,
-      "previousClose": 24.61,
+      "price": 22.2,
+      "previousClose": 23.77,
       "currency": "USD",
       "name": "CBOE Volatility Index",
-      "time": 1797455701,
+      "time": 1797514726,
       "fiftyTwoWeekHigh": 40.03,
-      "fiftyTwoWeekLow": 0.0,
+      "fiftyTwoWeekLow": 13.38,
       "history": [
-        {
-          "x": 1789542000000,
-          "y": 17.71
-        },
         {
           "x": 1789628400000,
           "y": 15.44
@@ -3290,15 +3290,19 @@
         {
           "x": 1797408000000,
           "y": 23.77
+        },
+        {
+          "x": 1797494400000,
+          "y": 22.2
         }
       ]
     },
     "KRW=X": {
-      "price": 1345.46,
+      "price": 1345.88,
       "previousClose": 1354.6,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1797490011,
+      "time": 1797515632,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1308.56,
       "history": [
@@ -3564,18 +3568,18 @@
         },
         {
           "x": 1797465600000,
-          "y": 1345.46
+          "y": 1345.88
         }
       ]
     },
     "CL=F": {
-      "price": 79.78,
-      "previousClose": 78.34,
+      "price": 80.29,
+      "previousClose": 77.94,
       "currency": "USD",
       "name": "Crude Oil Jan 27",
-      "time": 1797489407,
+      "time": 1797515037,
       "fiftyTwoWeekHigh": 119.48,
-      "fiftyTwoWeekLow": 55.2,
+      "fiftyTwoWeekLow": 55.76,
       "history": [
         {
           "x": 1789617600000,
@@ -3835,7 +3839,7 @@
         },
         {
           "x": 1797483600000,
-          "y": 79.78
+          "y": 80.29
         }
       ]
     }
