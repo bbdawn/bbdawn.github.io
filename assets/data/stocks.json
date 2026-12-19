@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:26:37Z",
+  "updatedAt": "2026-12-19T17:45:13Z",
   "quotes": {
     "005930.KS": {
       "price": 178100.0,
@@ -1305,11 +1305,11 @@
       ]
     },
     "BTC-USD": {
-      "price": 47276.84,
+      "price": 47159.99,
       "previousClose": 45702.73,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1797686796,
+      "time": 1797702270,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1679,7 +1679,7 @@
         },
         {
           "x": 1797638400000,
-          "y": 47276.84
+          "y": 47159.99
         }
       ]
     },
@@ -2486,7 +2486,7 @@
     },
     "^IXIC": {
       "price": 24888.18,
-      "previousClose": 24420.176,
+      "previousClose": 24420.2,
       "currency": "USD",
       "name": "NASDAQ Composite",
       "time": 1797632159,
