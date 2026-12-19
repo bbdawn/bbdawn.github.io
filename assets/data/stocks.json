@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:14:40Z",
+  "updatedAt": "2026-12-19T13:26:37Z",
   "quotes": {
     "005930.KS": {
       "price": 178100.0,
@@ -8,7 +8,7 @@
       "name": "Samsung Electronics Co., Ltd.",
       "time": 1797575426,
       "fiftyTwoWeekHigh": 374500.0,
-      "fiftyTwoWeekLow": 106200.0,
+      "fiftyTwoWeekLow": 109300.0,
       "history": [
         {
           "x": 1789689600000,
@@ -267,7 +267,7 @@
       "name": "SK hynix Inc.",
       "time": 1797575429,
       "fiftyTwoWeekHigh": 2987000.0,
-      "fiftyTwoWeekLow": 547000.0,
+      "fiftyTwoWeekLow": 567000.0,
       "history": [
         {
           "x": 1789689600000,
@@ -785,7 +785,7 @@
       "name": "KOSPI Composite Index",
       "time": 1797591940,
       "fiftyTwoWeekHigh": 9385.59,
-      "fiftyTwoWeekLow": 3997.05,
+      "fiftyTwoWeekLow": 4083.13,
       "history": [
         {
           "x": 1789689600000,
@@ -1305,11 +1305,11 @@
       ]
     },
     "BTC-USD": {
-      "price": 47070.8,
+      "price": 47276.84,
       "previousClose": 45702.73,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1797664477,
+      "time": 1797686796,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1679,7 +1679,7 @@
         },
         {
           "x": 1797638400000,
-          "y": 47070.8
+          "y": 47276.84
         }
       ]
     },
