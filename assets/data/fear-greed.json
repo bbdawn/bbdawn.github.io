@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T06:55:00Z",
-  "score": 48.6857142857143,
+  "updatedAt": "2026-12-24T14:31:58Z",
+  "score": 52.8571428571429,
   "rating": "neutral",
   "previousClose": 48.7428571428571,
   "previousWeek": 37.4,
@@ -20,8 +20,8 @@
       "rating": "greed"
     },
     "put_call_options": {
-      "score": 70.6,
-      "rating": "greed"
+      "score": 99.8,
+      "rating": "extreme greed"
     },
     "market_volatility_vix": {
       "score": 50,
@@ -507,15 +507,15 @@
     },
     {
       "x": 1797984000000,
-      "y": 48.69
+      "y": 52.86
     },
     {
       "x": 1798070400000,
-      "y": 48.69
+      "y": 52.86
     },
     {
-      "x": 1798074000000,
-      "y": 48.69
+      "x": 1798121668000,
+      "y": 52.86
     }
   ]
 }
