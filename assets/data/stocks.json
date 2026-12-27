@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:34:31Z",
+  "updatedAt": "2026-12-27T00:14:45Z",
   "quotes": {
     "005930.KS": {
       "price": 183700.0,
@@ -1305,18 +1305,14 @@
       ]
     },
     "BTC-USD": {
-      "price": 49423.65,
-      "previousClose": 49857.883,
+      "price": 49379.54,
+      "previousClose": 49297.465,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1798317268,
+      "time": 1798330483,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
-        {
-          "x": 1790380800000,
-          "y": 84406.45
-        },
         {
           "x": 1790467200000,
           "y": 84458.09
@@ -1678,8 +1674,8 @@
           "y": 49856.13
         },
         {
-          "x": 1798243200000,
-          "y": 49423.65
+          "x": 1798329600000,
+          "y": 49379.54
         }
       ]
     },
@@ -3561,7 +3557,7 @@
       ]
     },
     "CL=F": {
-      "price": 80.93,
+      "price": 80.63,
       "previousClose": 80.93,
       "currency": "USD",
       "name": "Crude Oil Feb 27",
