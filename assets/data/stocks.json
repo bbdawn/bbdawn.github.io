@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:45:39Z",
+  "updatedAt": "2026-12-27T18:39:04Z",
   "quotes": {
     "005930.KS": {
       "price": 183700.0,
@@ -8,7 +8,7 @@
       "name": "Samsung Electronics Co., Ltd.",
       "time": 1798093803,
       "fiftyTwoWeekHigh": 374500.0,
-      "fiftyTwoWeekLow": 118200.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1790553600000,
@@ -267,7 +267,7 @@
       "name": "SK hynix Inc.",
       "time": 1798093803,
       "fiftyTwoWeekHigh": 2987000.0,
-      "fiftyTwoWeekLow": 625000.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1790553600000,
@@ -526,7 +526,7 @@
       "name": "Hyundai Motor Company",
       "time": 1798093805,
       "fiftyTwoWeekHigh": 783000.0,
-      "fiftyTwoWeekLow": 240500.0,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1790553600000,
@@ -785,7 +785,7 @@
       "name": "KOSPI Composite Index",
       "time": 1798110340,
       "fiftyTwoWeekHigh": 9385.59,
-      "fiftyTwoWeekLow": 4146.48,
+      "fiftyTwoWeekLow": 0.0,
       "history": [
         {
           "x": 1790553600000,
@@ -1296,16 +1296,16 @@
         },
         {
           "x": 1798122600000,
-          "y": 3646.7
+          "y": 3651.5
         }
       ]
     },
     "BTC-USD": {
-      "price": 49454.89,
+      "price": 50105.31,
       "previousClose": 49297.465,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1798379135,
+      "time": 1798396740,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1675,7 +1675,7 @@
         },
         {
           "x": 1798329600000,
-          "y": 49454.89
+          "y": 50105.31
         }
       ]
     },
@@ -2482,7 +2482,7 @@
     },
     "^IXIC": {
       "price": 25187.15,
-      "previousClose": 25028.963,
+      "previousClose": 25029.0,
       "currency": "USD",
       "name": "NASDAQ Composite",
       "time": 1798139759,
@@ -3290,7 +3290,7 @@
       "previousClose": 1332.98,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1798259478,
+      "time": 1798392345,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1308.56,
       "history": [
@@ -3551,7 +3551,7 @@
           "y": 1336.25
         },
         {
-          "x": 1798259478000,
+          "x": 1798392345000,
           "y": 1332.78
         }
       ]
@@ -3815,7 +3815,7 @@
         },
         {
           "x": 1798122600000,
-          "y": 80.93
+          "y": 80.63
         }
       ]
     }
