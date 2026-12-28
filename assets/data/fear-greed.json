@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T02:32:10Z",
+  "updatedAt": "2026-12-28T10:38:33Z",
   "score": 54.2857142857143,
   "rating": "neutral",
-  "previousClose": 48.7428571428571,
-  "previousWeek": 37.4,
-  "previousMonth": 10.9613019891501,
-  "previousYear": 58.0,
+  "previousClose": 54.2857142857143,
+  "previousWeek": 43.2571428571429,
+  "previousMonth": 29.4571428571429,
+  "previousYear": 54.857142857142854,
   "components": {
     "market_momentum_sp500": {
       "score": 18.4,
@@ -37,10 +37,6 @@
     }
   },
   "historical": [
-    {
-      "x": 1783641600000,
-      "y": 46.83
-    },
     {
       "x": 1783900800000,
       "y": 40.86
@@ -514,7 +510,11 @@
       "y": 54.29
     },
     {
-      "x": 1798156795000,
+      "x": 1798416000000,
+      "y": 54.29
+    },
+    {
+      "x": 1798453021000,
       "y": 54.29
     }
   ]
