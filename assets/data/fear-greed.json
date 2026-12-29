@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:16:00Z",
+  "updatedAt": "2026-12-29T03:49:24Z",
   "score": 52.2857142857143,
   "rating": "neutral",
   "previousClose": 54.2857142857143,
@@ -16,11 +16,11 @@
       "rating": "neutral"
     },
     "stock_price_breadth": {
-      "score": 67,
+      "score": 67.2,
       "rating": "greed"
     },
     "put_call_options": {
-      "score": 91.4,
+      "score": 91.2,
       "rating": "extreme greed"
     },
     "market_volatility_vix": {
@@ -514,7 +514,7 @@
       "y": 52.29
     },
     {
-      "x": 1798491800000,
+      "x": 1798502382000,
       "y": 52.29
     }
   ]
