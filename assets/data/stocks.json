@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:59:16Z",
+  "updatedAt": "2027-01-01T19:34:16Z",
   "quotes": {
     "005930.KS": {
       "price": 176100.0,
@@ -1321,11 +1321,11 @@
       ]
     },
     "BTC-USD": {
-      "price": 49399.43,
+      "price": 49107.96,
       "previousClose": 49322.438,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1798804751,
+      "time": 1798832053,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1699,7 +1699,7 @@
         },
         {
           "x": 1798761600000,
-          "y": 49399.43
+          "y": 49107.96
         }
       ]
     },
