@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:31:27Z",
+  "updatedAt": "2027-01-01T11:59:16Z",
   "quotes": {
     "005930.KS": {
       "price": 176100.0,
@@ -1063,10 +1063,6 @@
       "fiftyTwoWeekLow": 3425.2,
       "history": [
         {
-          "x": 1790740800000,
-          "y": 4186.7
-        },
-        {
           "x": 1790827200000,
           "y": 4202.3
         },
@@ -1320,16 +1316,16 @@
         },
         {
           "x": 1798693200000,
-          "y": 3588.9
+          "y": 3596.7
         }
       ]
     },
     "BTC-USD": {
-      "price": 49236.14,
+      "price": 49399.43,
       "previousClose": 49322.438,
       "currency": "USD",
       "name": "Bitcoin USD",
-      "time": 1798774284,
+      "time": 1798804751,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
       "history": [
@@ -1698,8 +1694,12 @@
           "y": 49938.2
         },
         {
+          "x": 1798675200000,
+          "y": 49323.19
+        },
+        {
           "x": 1798761600000,
-          "y": 49236.14
+          "y": 49399.43
         }
       ]
     },
@@ -3040,17 +3040,13 @@
     },
     "^VIX": {
       "price": 17.69,
-      "previousClose": 16.82,
+      "previousClose": 17.69,
       "currency": "USD",
       "name": "CBOE Volatility Index",
       "time": 1798751701,
       "fiftyTwoWeekHigh": 40.03,
       "fiftyTwoWeekLow": 13.8,
       "history": [
-        {
-          "x": 1790751600000,
-          "y": 16.34
-        },
         {
           "x": 1790838000000,
           "y": 16.39
@@ -3314,11 +3310,11 @@
       ]
     },
     "KRW=X": {
-      "price": 1331.4,
+      "price": 1326.8,
       "previousClose": 1330.3,
       "currency": "KRW",
       "name": "USD/KRW",
-      "time": 1798774252,
+      "time": 1798799420,
       "fiftyTwoWeekHigh": 1587.7,
       "fiftyTwoWeekLow": 1308.56,
       "history": [
@@ -3584,7 +3580,7 @@
         },
         {
           "x": 1798761600000,
-          "y": 1331.4
+          "y": 1326.8
         }
       ]
     },
@@ -3597,10 +3593,6 @@
       "fiftyTwoWeekHigh": 119.48,
       "fiftyTwoWeekLow": 55.76,
       "history": [
-        {
-          "x": 1790740800000,
-          "y": 90.42
-        },
         {
           "x": 1790827200000,
           "y": 92.87
@@ -3855,7 +3847,7 @@
         },
         {
           "x": 1798693200000,
-          "y": 80.64
+          "y": 80.87
         }
       ]
     }
